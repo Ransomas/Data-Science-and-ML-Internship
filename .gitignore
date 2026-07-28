@@ -13,9 +13,11 @@ env/
 
 # Data (large/raw datasets — track selectively per assignment if needed)
 data/raw/
-data/*.csv
-data/*.xlsx
-data/*.zip
+/data/*.csv
+/data/*.xlsx
+/data/*.zip
+# Note: assignment-level data/ folders (assignments/**/data/) ARE tracked
+# since these are small course-provided datasets needed to run the notebooks.
 
 # OS / editor
 .DS_Store
