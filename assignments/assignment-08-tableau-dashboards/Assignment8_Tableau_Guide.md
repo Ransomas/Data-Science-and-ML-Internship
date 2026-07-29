@@ -4,6 +4,25 @@ A step-by-step build guide for all four problem statements. Tableau workbooks ar
 Tableau Desktop's GUI, not code, so this guide walks through the exact menu paths, field names,
 and formulas to use — matching the real column names in your three datasets.
 
+## Recurring UI patterns (visual reference)
+
+Most steps below reuse the same handful of Tableau interface patterns. Four reference diagrams
+were generated alongside this guide (shown in the chat conversation where it was built) — keep
+them in mind as you work through the steps:
+
+1. **Workspace layout** — Data pane on the left (blue pills = dimensions, green pills = measures)
+   → drag dimensions to **Columns**, measures to **Rows**, use the **Marks card** for
+   color/size/label/detail.
+2. **Calculated field dialog** — right-click any field → **Create → Calculated Field** opens a
+   name box + formula editor. This is where every `Total`, `Percentage`, `Grade`, `Result`, and
+   bin/set formula in this guide gets typed.
+3. **Show Me panel** (top-right of the toolbar) — once your shelves have fields on them, this
+   panel highlights which chart types fit; click Bar, Pie, Treemap, Packed Bubbles, or Histogram
+   as needed.
+4. **Dashboard + action filters** — drag multiple worksheets onto one dashboard canvas, then
+   **Dashboard → Actions → Add Action → Filter** so clicking a mark on one chart filters the
+   others (used in Problem Statement 4, Step 7).
+
 > **Field name note:** Excel column headers in these files have trailing spaces (e.g.
 > `"Quarter end date "`, `"Agriculture, Forestry and Fishing "`). Tableau usually displays them
 > trimmed, but if you see odd blank characters in a field name, that's why.
